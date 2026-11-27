@@ -25,11 +25,13 @@ export interface Card {
   en: string
   tr: string
   pic?: string
+  /** who reads the English side */
+  voice: 'en' | 'alya'
 }
-const c = (en: string, tr: string, pic?: string): Card => {
-  reg('en', en)
+const c = (en: string, tr: string, pic?: string, voice: 'en' | 'alya' = 'en'): Card => {
+  reg(voice, en)
   reg('tr', tr)
-  return { id: en, en, tr, pic: pic && 'obj/' + pic }
+  return { id: en, en, tr, voice, pic: pic && (pic.includes('/') ? pic : 'obj/' + pic) }
 }
 export interface Deck {
   id: string
@@ -39,6 +41,17 @@ export interface Deck {
   cards: Card[]
 }
 export const DECKS: Deck[] = [
+  {
+    id: 'me', en: 'About Me', tr: 'Kendimi Tanıtıyorum', pic: 'ch/alya-happy',
+    cards: [
+      c('Hi! My name is Alya.', 'Merhaba! Benim adım Alya.', 'ch/alya-wave', 'alya'),
+      c('I am seven years old.', 'Ben yedi yaşındayım.', undefined, 'alya'),
+      c('My favourite colour is lilac.', 'En sevdiğim renk lila.', 'shoes-lilac', 'alya'),
+      c('My favourite number is six.', 'En sevdiğim sayı altı.', undefined, 'alya'),
+      c('My favourite toy is my doll.', 'En sevdiğim oyuncak bebeğim.', undefined, 'alya'),
+      c('I like tennis and volleyball.', 'Tenisi ve voleybolu severim.', 'volleyball', 'alya'),
+    ],
+  },
   {
     id: 'where', en: 'In, On, Under', tr: 'İçinde, Üstünde, Altında', pic: 'obj/box',
     cards: [
@@ -116,16 +129,9 @@ export const DECKS: Deck[] = [
       c('Repeat after me.', 'Benden sonra tekrar et.'),
       c('Read, please.', 'Oku lütfen.'),
       c('What does that mean?', 'Bu ne demek?'),
-      c('Look at the picture.', 'Resme bak.'),
       c('Answer the question.', 'Soruyu cevapla.'),
-      c('Ask me a question.', 'Bana bir soru sor.'),
-      c('Say it again, please.', 'Tekrar söyle lütfen.'),
-      c('Speak louder, please.', 'Daha yüksek sesle konuş lütfen.'),
-      c('Write it down, please.', 'Yaz lütfen.'),
       c('Do you understand?', 'Anladın mı?'),
       c('Are you ready?', 'Hazır mısın?'),
-      c("It's your turn.", 'Sıra sende.'),
-      c('How do you say it in English?', 'Bunu İngilizce nasıl söylersin?'),
     ],
   },
 ]
@@ -174,7 +180,7 @@ export const FIVE_TIMES: Dict[] = (
 export const T = {
   hello: L("Hello, Alya! It's homework time!", 'Merhaba Alya! Ödev zamanı!'),
   plan: L('Get your notebook and your pencil.', 'Defterini ve kalemini hazırla.'),
-  cards: L('Part one. Look, listen and learn.', 'Birinci bölüm. Bir karta dokun, kart dönsün ve Türkçesini duy. Tekrar dokunursan İngilizcesine döner.'),
+  cards: L('Part one. Look, listen and learn.', 'Birinci bölüm. Bir karta dokun, kart dönsün ve Türkçesini duy. Yazılışlarına dikkat et.'),
   about: L('Part two. Listen and write about you.', 'İkinci bölüm. Her hoparlöre dokun, cümleyi dinle ve defterine yaz. Bu cümlelerle kendini tanıtıyorsun.'),
   five: L('Part three. Listen and write it five times.', 'Üçüncü bölüm. Her hoparlöre dokun, dinle ve defterine beş kez yaz.'),
   check: L('Check time! Look at your notebook.', 'Kontrol zamanı! Defterine bak. Yanlış yazdıysan, altında biraz boşluk bırak ve doğrusunu beş kez yaz.'),

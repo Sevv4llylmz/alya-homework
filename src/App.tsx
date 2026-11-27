@@ -172,23 +172,31 @@ function Cards({ back, next }: { back: () => void; next: () => void }) {
   const [seen, setSeen] = useSaved<string[]>('seen', [])
   const D = DECKS[deck]
   const card: Card = D.cards[i]
+  const total = DECKS.reduce((n, d) => n + d.cards.length, 0)
+  const seenN = DECKS.reduce((n, d) => n + d.cards.filter((c) => seen.includes(c.id)).length, 0)
+  const allSeen = seenN >= total
+  // the card on screen counts as seen (also the very first one)
+  useEffect(() => {
+    if (!seen.includes(card.id)) setSeen([...seen, card.id])
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [card.id])
   const show = (dk: number, k: number) => {
     const cd = DECKS[dk].cards[k]
     setDeck(dk)
     setI(k)
     setFlipped(false)
-    play('en', cd.en)
-    if (!seen.includes(cd.id)) setSeen([...seen, cd.id])
+    play(cd.voice, cd.en)
   }
   const flip = () => {
-    if (!seen.includes(card.id)) setSeen([...seen, card.id])
     const f = !flipped
     setFlipped(f)
     if (f) play('tr', card.tr)
-    else play('en', card.en)
+    else play(card.voice, card.en)
   }
   const atEnd = i === D.cards.length - 1
-  const nextDeck = deck < DECKS.length - 1 ? deck + 1 : null
+  // at the end of a deck: go on to the next deck that still has cards she has not seen
+  const order = DECKS.map((_, k) => (deck + 1 + k) % DECKS.length)
+  const nextDeck = order.find((k) => k !== deck && DECKS[k].cards.some((c) => !seen.includes(c.id))) ?? (deck < DECKS.length - 1 ? deck + 1 : null)
   return (
     <div className="screen">
       <Header line={T.cards} back={back} n={1} title="Cards · Kartlar" />
@@ -197,7 +205,7 @@ function Cards({ back, next }: { back: () => void; next: () => void }) {
           {DECKS.map((x, k) => {
             const n = x.cards.filter((cd) => seen.includes(cd.id)).length
             return (
-              <button key={x.id} className={'card deck' + (k === deck ? ' is-selected' : '')} onClick={() => show(k, 0)}>
+              <button key={x.id} className={'card deck' + (k === deck ? ' is-selected' : '') + (n === x.cards.length ? ' is-complete' : '')} onClick={() => show(k, 0)}>
                 <img src={img(x.pic)} alt="" />
                 <span className="deck-text">
                   <span className="deck-title">{x.en}</span>
@@ -211,45 +219,53 @@ function Cards({ back, next }: { back: () => void; next: () => void }) {
           })}
         </div>
         <div className="stage-card">
-          <button className={'flip' + (flipped ? ' is-flipped' : '')} onClick={flip} aria-label={flipped ? card.tr : card.en} data-testid="flash">
-            <span className="face front">
-              {card.pic && <img src={img(card.pic)} alt="" />}
-              <span className={'card-en' + (card.en.length > 18 ? ' long' : '')}>{card.en}</span>
-              <span className="hint">
-                <RotateCcw size={20} /> Türkçesi için dokun
+          <div className="flip-box">
+            <button className={'flip' + (flipped ? ' is-flipped' : '')} onClick={flip} aria-label={flipped ? card.tr : card.en} data-testid="flash">
+              <span className="face front">
+                {card.pic && <img src={img(card.pic)} alt="" />}
+                <span className={'card-en' + (card.en.length > 18 ? ' long' : '')}>{card.en}</span>
+                <span className="hint">
+                  <RotateCcw size={20} /> Türkçesi için dokun
+                </span>
               </span>
-            </span>
-            <span className="face back">
-              <span className={'card-tr' + (card.tr.length > 18 ? ' long' : '')}>{card.tr}</span>
-              <span className="card-en-small">{card.en}</span>
-              <span className="hint">
-                <RotateCcw size={20} /> İngilizcesi için dokun
+              <span className="face back">
+                <span className={'card-tr' + (card.tr.length > 18 ? ' long' : '')}>{card.tr}</span>
+                <span className="card-en-small">{card.en}</span>
+                <span className="hint">
+                  <RotateCcw size={20} /> İngilizcesi için dokun
+                </span>
               </span>
+            </button>
+          </div>
+          {/* right under the card: it is clear that more cards follow */}
+          <div className="card-nav">
+            <button className="btn btn-cream round" aria-label="Previous card" disabled={i === 0} onClick={() => show(deck, i - 1)}>
+              <ArrowLeft size={32} />
+            </button>
+            <button className="btn btn-sun nav-listen" aria-label="Listen" onClick={() => (flipped ? play('tr', card.tr) : play(card.voice, card.en))}>
+              <Volume2 size={28} />
+            </button>
+            <span className="counter">
+              {i + 1} / {D.cards.length}
             </span>
-          </button>
+            {atEnd && nextDeck !== null ? (
+              <button className="btn btn-lav next-deck" onClick={() => show(nextDeck, 0)}>
+                {DECKS[nextDeck].en} <ArrowRight size={26} />
+              </button>
+            ) : (
+              <button className="btn btn-cream round" aria-label="Next card" disabled={atEnd} onClick={() => show(deck, i + 1)}>
+                <ArrowRight size={32} />
+              </button>
+            )}
+          </div>
         </div>
       </div>
       <footer className="foot">
-        <button className="btn btn-cream round" aria-label="Previous card" disabled={i === 0} onClick={() => show(deck, i - 1)}>
-          <ArrowLeft size={32} />
-        </button>
-        <button className="btn btn-sun" onClick={() => (flipped ? play('tr', card.tr) : play('en', card.en))}>
-          <Volume2 size={26} /> Listen
-        </button>
-        <span className="counter">
-          {i + 1} / {D.cards.length}
+        <span className="all-progress">
+          {allSeen ? <span className="ok">Bütün kartlara baktın!</span> : <span>Bütün kartlara bak: {seenN} / {total}</span>}
         </span>
-        {atEnd && nextDeck !== null ? (
-          <button className="btn btn-lav" onClick={() => show(nextDeck, 0)}>
-            {DECKS[nextDeck].en} <ArrowRight size={26} />
-          </button>
-        ) : (
-          <button className="btn btn-cream round" aria-label="Next card" disabled={atEnd} onClick={() => show(deck, i + 1)}>
-            <ArrowRight size={32} />
-          </button>
-        )}
         <span className="grow" />
-        <button className="btn btn-teal big-btn" onClick={next}>
+        <button className={'btn btn-teal big-btn part-next' + (allSeen ? ' pulse' : '')} disabled={!allSeen} onClick={next}>
           Part 2 <ArrowRight size={30} />
         </button>
       </footer>

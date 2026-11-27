@@ -1,5 +1,53 @@
 [
  {
+  "voice": "alya",
+  "text": "Hi! My name is Alya."
+ },
+ {
+  "voice": "tr",
+  "text": "Merhaba! Benim adım Alya."
+ },
+ {
+  "voice": "alya",
+  "text": "I am seven years old."
+ },
+ {
+  "voice": "tr",
+  "text": "Ben yedi yaşındayım."
+ },
+ {
+  "voice": "alya",
+  "text": "My favourite colour is lilac."
+ },
+ {
+  "voice": "tr",
+  "text": "En sevdiğim renk lila."
+ },
+ {
+  "voice": "alya",
+  "text": "My favourite number is six."
+ },
+ {
+  "voice": "tr",
+  "text": "En sevdiğim sayı altı."
+ },
+ {
+  "voice": "alya",
+  "text": "My favourite toy is my doll."
+ },
+ {
+  "voice": "tr",
+  "text": "En sevdiğim oyuncak bebeğim."
+ },
+ {
+  "voice": "alya",
+  "text": "I like tennis and volleyball."
+ },
+ {
+  "voice": "tr",
+  "text": "Tenisi ve voleybolu severim."
+ },
+ {
   "voice": "en",
   "text": "in"
  },
@@ -433,51 +481,11 @@
  },
  {
   "voice": "en",
-  "text": "Look at the picture."
- },
- {
-  "voice": "tr",
-  "text": "Resme bak."
- },
- {
-  "voice": "en",
   "text": "Answer the question."
  },
  {
   "voice": "tr",
   "text": "Soruyu cevapla."
- },
- {
-  "voice": "en",
-  "text": "Ask me a question."
- },
- {
-  "voice": "tr",
-  "text": "Bana bir soru sor."
- },
- {
-  "voice": "en",
-  "text": "Say it again, please."
- },
- {
-  "voice": "tr",
-  "text": "Tekrar söyle lütfen."
- },
- {
-  "voice": "en",
-  "text": "Speak louder, please."
- },
- {
-  "voice": "tr",
-  "text": "Daha yüksek sesle konuş lütfen."
- },
- {
-  "voice": "en",
-  "text": "Write it down, please."
- },
- {
-  "voice": "tr",
-  "text": "Yaz lütfen."
  },
  {
   "voice": "en",
@@ -496,64 +504,24 @@
   "text": "Hazır mısın?"
  },
  {
-  "voice": "en",
-  "text": "It's your turn."
- },
- {
-  "voice": "tr",
-  "text": "Sıra sende."
- },
- {
-  "voice": "en",
-  "text": "How do you say it in English?"
- },
- {
-  "voice": "tr",
-  "text": "Bunu İngilizce nasıl söylersin?"
- },
- {
-  "voice": "alya",
-  "text": "Hi! My name is Alya."
- },
- {
   "voice": "alyaslow",
   "text": "Hi! My name is Alya."
- },
- {
-  "voice": "alya",
-  "text": "I am seven years old."
  },
  {
   "voice": "alyaslow",
   "text": "I am seven years old."
  },
  {
-  "voice": "alya",
-  "text": "My favourite colour is lilac."
- },
- {
   "voice": "alyaslow",
   "text": "My favourite colour is lilac."
- },
- {
-  "voice": "alya",
-  "text": "My favourite number is six."
  },
  {
   "voice": "alyaslow",
   "text": "My favourite number is six."
  },
  {
-  "voice": "alya",
-  "text": "My favourite toy is my doll."
- },
- {
   "voice": "alyaslow",
   "text": "My favourite toy is my doll."
- },
- {
-  "voice": "alya",
-  "text": "I like tennis and volleyball."
  },
  {
   "voice": "alyaslow",
@@ -625,7 +593,7 @@
  },
  {
   "voice": "tr",
-  "text": "Birinci bölüm. Bir karta dokun, kart dönsün ve Türkçesini duy. Tekrar dokunursan İngilizcesine döner."
+  "text": "Birinci bölüm. Bir karta dokun, kart dönsün ve Türkçesini duy. Yazılışlarına dikkat et."
  },
  {
   "voice": "en",
