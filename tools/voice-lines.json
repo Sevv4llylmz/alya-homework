@@ -1,0 +1,670 @@
+[
+ {
+  "voice": "en",
+  "text": "in"
+ },
+ {
+  "voice": "tr",
+  "text": "içinde"
+ },
+ {
+  "voice": "en",
+  "text": "on"
+ },
+ {
+  "voice": "tr",
+  "text": "üstünde"
+ },
+ {
+  "voice": "en",
+  "text": "under"
+ },
+ {
+  "voice": "tr",
+  "text": "altında"
+ },
+ {
+  "voice": "en",
+  "text": "Where's the cat?"
+ },
+ {
+  "voice": "tr",
+  "text": "Kedi nerede?"
+ },
+ {
+  "voice": "en",
+  "text": "It's in the box."
+ },
+ {
+  "voice": "tr",
+  "text": "Kutunun içinde."
+ },
+ {
+  "voice": "en",
+  "text": "It's on the table."
+ },
+ {
+  "voice": "tr",
+  "text": "Masanın üstünde."
+ },
+ {
+  "voice": "en",
+  "text": "It's under the chair."
+ },
+ {
+  "voice": "tr",
+  "text": "Sandalyenin altında."
+ },
+ {
+  "voice": "en",
+  "text": "board"
+ },
+ {
+  "voice": "tr",
+  "text": "tahta"
+ },
+ {
+  "voice": "en",
+  "text": "bookcase"
+ },
+ {
+  "voice": "tr",
+  "text": "kitaplık"
+ },
+ {
+  "voice": "en",
+  "text": "cupboard"
+ },
+ {
+  "voice": "tr",
+  "text": "dolap"
+ },
+ {
+  "voice": "en",
+  "text": "computer"
+ },
+ {
+  "voice": "tr",
+  "text": "bilgisayar"
+ },
+ {
+  "voice": "en",
+  "text": "desk"
+ },
+ {
+  "voice": "tr",
+  "text": "sıra"
+ },
+ {
+  "voice": "en",
+  "text": "ruler"
+ },
+ {
+  "voice": "tr",
+  "text": "cetvel"
+ },
+ {
+  "voice": "en",
+  "text": "television"
+ },
+ {
+  "voice": "tr",
+  "text": "televizyon"
+ },
+ {
+  "voice": "en",
+  "text": "whiteboard"
+ },
+ {
+  "voice": "tr",
+  "text": "beyaz tahta"
+ },
+ {
+  "voice": "en",
+  "text": "How many pens are there?"
+ },
+ {
+  "voice": "tr",
+  "text": "Kaç tane kalem var?"
+ },
+ {
+  "voice": "en",
+  "text": "There are twelve pens."
+ },
+ {
+  "voice": "tr",
+  "text": "On iki kalem var."
+ },
+ {
+  "voice": "en",
+  "text": "Is there a ruler?"
+ },
+ {
+  "voice": "tr",
+  "text": "Cetvel var mı?"
+ },
+ {
+  "voice": "en",
+  "text": "Yes, there is."
+ },
+ {
+  "voice": "tr",
+  "text": "Evet, var."
+ },
+ {
+  "voice": "en",
+  "text": "No, there isn't."
+ },
+ {
+  "voice": "tr",
+  "text": "Hayır, yok."
+ },
+ {
+  "voice": "en",
+  "text": "alien"
+ },
+ {
+  "voice": "tr",
+  "text": "uzaylı"
+ },
+ {
+  "voice": "en",
+  "text": "board game"
+ },
+ {
+  "voice": "tr",
+  "text": "kutu oyunu"
+ },
+ {
+  "voice": "en",
+  "text": "camera"
+ },
+ {
+  "voice": "tr",
+  "text": "fotoğraf makinesi"
+ },
+ {
+  "voice": "en",
+  "text": "kite"
+ },
+ {
+  "voice": "tr",
+  "text": "uçurtma"
+ },
+ {
+  "voice": "en",
+  "text": "lorry"
+ },
+ {
+  "voice": "tr",
+  "text": "kamyon"
+ },
+ {
+  "voice": "en",
+  "text": "robot"
+ },
+ {
+  "voice": "tr",
+  "text": "robot"
+ },
+ {
+  "voice": "en",
+  "text": "tablet"
+ },
+ {
+  "voice": "tr",
+  "text": "tablet"
+ },
+ {
+  "voice": "en",
+  "text": "teddy bear"
+ },
+ {
+  "voice": "tr",
+  "text": "oyuncak ayı"
+ },
+ {
+  "voice": "en",
+  "text": "watch"
+ },
+ {
+  "voice": "tr",
+  "text": "kol saati"
+ },
+ {
+  "voice": "en",
+  "text": "This is a robot."
+ },
+ {
+  "voice": "tr",
+  "text": "Bu bir robot."
+ },
+ {
+  "voice": "en",
+  "text": "These are kites."
+ },
+ {
+  "voice": "tr",
+  "text": "Bunlar uçurtma."
+ },
+ {
+  "voice": "en",
+  "text": "That is a camera."
+ },
+ {
+  "voice": "tr",
+  "text": "Şu bir fotoğraf makinesi."
+ },
+ {
+  "voice": "en",
+  "text": "Those are aliens."
+ },
+ {
+  "voice": "tr",
+  "text": "Şunlar uzaylı."
+ },
+ {
+  "voice": "en",
+  "text": "Whose is this?"
+ },
+ {
+  "voice": "tr",
+  "text": "Bu kimin?"
+ },
+ {
+  "voice": "en",
+  "text": "It's Mia's."
+ },
+ {
+  "voice": "tr",
+  "text": "Mia’nın."
+ },
+ {
+  "voice": "en",
+  "text": "bed"
+ },
+ {
+  "voice": "tr",
+  "text": "yatak"
+ },
+ {
+  "voice": "en",
+  "text": "chair"
+ },
+ {
+  "voice": "tr",
+  "text": "sandalye"
+ },
+ {
+  "voice": "en",
+  "text": "clock"
+ },
+ {
+  "voice": "tr",
+  "text": "duvar saati"
+ },
+ {
+  "voice": "en",
+  "text": "lamp"
+ },
+ {
+  "voice": "tr",
+  "text": "lamba"
+ },
+ {
+  "voice": "en",
+  "text": "mat"
+ },
+ {
+  "voice": "tr",
+  "text": "paspas"
+ },
+ {
+  "voice": "en",
+  "text": "mirror"
+ },
+ {
+  "voice": "tr",
+  "text": "ayna"
+ },
+ {
+  "voice": "en",
+  "text": "phone"
+ },
+ {
+  "voice": "tr",
+  "text": "telefon"
+ },
+ {
+  "voice": "en",
+  "text": "sofa"
+ },
+ {
+  "voice": "tr",
+  "text": "kanepe"
+ },
+ {
+  "voice": "en",
+  "text": "table"
+ },
+ {
+  "voice": "tr",
+  "text": "masa"
+ },
+ {
+  "voice": "en",
+  "text": "mine"
+ },
+ {
+  "voice": "tr",
+  "text": "benim"
+ },
+ {
+  "voice": "en",
+  "text": "yours"
+ },
+ {
+  "voice": "tr",
+  "text": "senin"
+ },
+ {
+  "voice": "en",
+  "text": "his"
+ },
+ {
+  "voice": "tr",
+  "text": "onun (erkek)"
+ },
+ {
+  "voice": "en",
+  "text": "hers"
+ },
+ {
+  "voice": "tr",
+  "text": "onun (kız)"
+ },
+ {
+  "voice": "en",
+  "text": "Which shoes are yours?"
+ },
+ {
+  "voice": "tr",
+  "text": "Hangi ayakkabılar senin?"
+ },
+ {
+  "voice": "en",
+  "text": "The grey ones are his."
+ },
+ {
+  "voice": "tr",
+  "text": "Gri olanlar onun."
+ },
+ {
+  "voice": "en",
+  "text": "Listen to me, please."
+ },
+ {
+  "voice": "tr",
+  "text": "Beni dinle lütfen."
+ },
+ {
+  "voice": "en",
+  "text": "Repeat after me."
+ },
+ {
+  "voice": "tr",
+  "text": "Benden sonra tekrar et."
+ },
+ {
+  "voice": "en",
+  "text": "Read, please."
+ },
+ {
+  "voice": "tr",
+  "text": "Oku lütfen."
+ },
+ {
+  "voice": "en",
+  "text": "What does that mean?"
+ },
+ {
+  "voice": "tr",
+  "text": "Bu ne demek?"
+ },
+ {
+  "voice": "en",
+  "text": "Look at the picture."
+ },
+ {
+  "voice": "tr",
+  "text": "Resme bak."
+ },
+ {
+  "voice": "en",
+  "text": "Answer the question."
+ },
+ {
+  "voice": "tr",
+  "text": "Soruyu cevapla."
+ },
+ {
+  "voice": "en",
+  "text": "Ask me a question."
+ },
+ {
+  "voice": "tr",
+  "text": "Bana bir soru sor."
+ },
+ {
+  "voice": "en",
+  "text": "Say it again, please."
+ },
+ {
+  "voice": "tr",
+  "text": "Tekrar söyle lütfen."
+ },
+ {
+  "voice": "en",
+  "text": "Speak louder, please."
+ },
+ {
+  "voice": "tr",
+  "text": "Daha yüksek sesle konuş lütfen."
+ },
+ {
+  "voice": "en",
+  "text": "Write it down, please."
+ },
+ {
+  "voice": "tr",
+  "text": "Yaz lütfen."
+ },
+ {
+  "voice": "en",
+  "text": "Do you understand?"
+ },
+ {
+  "voice": "tr",
+  "text": "Anladın mı?"
+ },
+ {
+  "voice": "en",
+  "text": "Are you ready?"
+ },
+ {
+  "voice": "tr",
+  "text": "Hazır mısın?"
+ },
+ {
+  "voice": "en",
+  "text": "It's your turn."
+ },
+ {
+  "voice": "tr",
+  "text": "Sıra sende."
+ },
+ {
+  "voice": "en",
+  "text": "How do you say it in English?"
+ },
+ {
+  "voice": "tr",
+  "text": "Bunu İngilizce nasıl söylersin?"
+ },
+ {
+  "voice": "alya",
+  "text": "Hi! My name is Alya."
+ },
+ {
+  "voice": "alyaslow",
+  "text": "Hi! My name is Alya."
+ },
+ {
+  "voice": "alya",
+  "text": "I am seven years old."
+ },
+ {
+  "voice": "alyaslow",
+  "text": "I am seven years old."
+ },
+ {
+  "voice": "alya",
+  "text": "My favourite colour is lilac."
+ },
+ {
+  "voice": "alyaslow",
+  "text": "My favourite colour is lilac."
+ },
+ {
+  "voice": "alya",
+  "text": "My favourite number is six."
+ },
+ {
+  "voice": "alyaslow",
+  "text": "My favourite number is six."
+ },
+ {
+  "voice": "alya",
+  "text": "My favourite toy is my doll."
+ },
+ {
+  "voice": "alyaslow",
+  "text": "My favourite toy is my doll."
+ },
+ {
+  "voice": "alya",
+  "text": "I like tennis and volleyball."
+ },
+ {
+  "voice": "alyaslow",
+  "text": "I like tennis and volleyball."
+ },
+ {
+  "voice": "slow",
+  "text": "ruler"
+ },
+ {
+  "voice": "slow",
+  "text": "cupboard"
+ },
+ {
+  "voice": "slow",
+  "text": "kite"
+ },
+ {
+  "voice": "slow",
+  "text": "robot"
+ },
+ {
+  "voice": "slow",
+  "text": "lamp"
+ },
+ {
+  "voice": "slow",
+  "text": "mirror"
+ },
+ {
+  "voice": "slow",
+  "text": "Where's the cat?"
+ },
+ {
+  "voice": "en",
+  "text": "It's under the table."
+ },
+ {
+  "voice": "slow",
+  "text": "It's under the table."
+ },
+ {
+  "voice": "slow",
+  "text": "There are twelve pens."
+ },
+ {
+  "voice": "slow",
+  "text": "Whose is this?"
+ },
+ {
+  "voice": "en",
+  "text": "Hello, Alya! It's homework time!"
+ },
+ {
+  "voice": "tr",
+  "text": "Merhaba Alya! Ödev zamanı!"
+ },
+ {
+  "voice": "en",
+  "text": "Get your notebook and your pencil."
+ },
+ {
+  "voice": "tr",
+  "text": "Defterini ve kalemini hazırla."
+ },
+ {
+  "voice": "en",
+  "text": "Part one. Look, listen and learn."
+ },
+ {
+  "voice": "tr",
+  "text": "Birinci bölüm. Bir karta dokun, kart dönsün ve Türkçesini duy. Tekrar dokunursan İngilizcesine döner."
+ },
+ {
+  "voice": "en",
+  "text": "Part two. Listen and write about you."
+ },
+ {
+  "voice": "tr",
+  "text": "İkinci bölüm. Her hoparlöre dokun, cümleyi dinle ve defterine yaz. Bu cümlelerle kendini tanıtıyorsun."
+ },
+ {
+  "voice": "en",
+  "text": "Part three. Listen and write it five times."
+ },
+ {
+  "voice": "tr",
+  "text": "Üçüncü bölüm. Her hoparlöre dokun, dinle ve defterine beş kez yaz."
+ },
+ {
+  "voice": "en",
+  "text": "Check time! Look at your notebook."
+ },
+ {
+  "voice": "tr",
+  "text": "Kontrol zamanı! Defterine bak. Yanlış yazdıysan, altında biraz boşluk bırak ve doğrusunu beş kez yaz."
+ },
+ {
+  "voice": "en",
+  "text": "Listen slowly."
+ },
+ {
+  "voice": "tr",
+  "text": "Yavaş dinle."
+ },
+ {
+  "voice": "en",
+  "text": "Well done, Alya! Your homework is finished!"
+ },
+ {
+  "voice": "tr",
+  "text": "Aferin Alya! Ödevin bitti!"
+ }
+]
